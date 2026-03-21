@@ -43,19 +43,19 @@ This project demonstrates fundamental Python concepts such as:
 
 
 💻 Sample Gameplay
-Word: _ _ _ _ _
-Attempts left: 6
+1. Word: _ _ _ _ _
+- Attempts left: 6
 
-Enter a letter: a
-Correct guess!
+2. Enter a letter: a
+- Correct guess!
 
-Word: _ a _ _ _
-Attempts left: 6
+3. Word: _ a _ _ _
+- Attempts left: 6
 
-Enter a letter: z
-Wrong guess!
+4. Enter a letter: z
+- Wrong guess!
 
-Attempts left: 5
+5. Attempts left: 5
 
 
 📌 Future Improvements
